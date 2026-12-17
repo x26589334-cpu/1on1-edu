@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://1on1-edu.co.kr/sitemap.xml
+Sitemap: https://1on1-edu.co.kr/sitemap-schools.xml
