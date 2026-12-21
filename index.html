@@ -94,6 +94,7 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/fix.css?v=20261217f">
+<style id="tc-style">.tc-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-bottom:10px}.tc-lab{font-size:12.5px;font-weight:700;color:var(--coral-dark);margin-right:4px}.tc-f{font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--paper);color:var(--navy);border:1px solid var(--line);cursor:pointer}.tc-f.on,.tc-f:hover{background:var(--navy);color:#fff;border-color:var(--navy)}.tc-count{text-align:center;color:var(--slate);font-size:13.5px;margin:14px 0 22px}.tc-card{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}.tc-card:hover{border-color:var(--coral-dark);transform:translateY(-2px)}.tc-top{display:flex;gap:12px;align-items:center}.tc-badge{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--coral-light);color:var(--coral-dark);display:grid;place-items:center;font-weight:800;font-size:16px}.tc-subj{font-size:12.5px;font-weight:700;color:var(--coral-dark);margin-bottom:2px}.tc-card h3{font-size:17px;margin:0;color:var(--navy)}.tc-card p{font-size:14px;line-height:1.65;color:var(--slate);margin:0}.tc-tags{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 0;padding:0}.tc-tags li{list-style:none;font-size:12px;padding:4px 10px;border-radius:999px;background:var(--cream,#f7f5f0);color:var(--navy)}.tc-more-wrap{text-align:center;margin-top:28px}.tc-more{font:inherit;font-weight:700;font-size:14.5px;padding:15px 30px;border-radius:999px;background:var(--coral-dark);color:#fff;border:none;cursor:pointer}.tc-more[hidden]{display:none}</style>
 </head>
 <body>
 
@@ -101,7 +102,7 @@
   <div class="wrap nav">
     <a class="logo" href="/"><span class="logo-mark">나</span>나주과외</a>
     <nav class="nav-links">
-      <a href="/schools.html">학교안내</a>
+      <a href="/schools.html">학교별 과외</a>
       <a href="/roadmap.html">학년별 커리큘럼</a>
       <a href="/about.html">선생님·진행절차</a>
       <a href="/news.html">뉴스</a>
@@ -115,7 +116,7 @@
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav">
-    <a href="/schools.html">학교안내</a>
+    <a href="/schools.html">학교별 과외</a>
     <a href="/roadmap.html">학년별 커리큘럼</a>
     <a href="/about.html">선생님·진행절차</a>
     <a href="/news.html">뉴스</a>
@@ -257,30 +258,7 @@
   </div>
 </section>
 
-<section id="areas" class="section-alt">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow-line">NAJU</div>
-      <h2>나주시<br>어디서나 동일한 커리큘럼</h2>
-      <p>빛가람동(혁신도시)·시내권은 물론 성북동·영강동, 남평읍과 금천면·세지면·왕곡면·반남면·다시면 읍면 지역까지, 화상으로 동일한 커리큘럼을 받을 수 있습니다. 학원이 밀집한 혁신도시든, 읍면지역 학원 부족 고민이 있는 지역이든 서울과 동일한 선생님, 동일한 커리큘럼으로 초등 기초부터 중고등 내신까지 준비할 수 있습니다. 나주시는 대부분 농어촌전형 대상 지역이라, 나주 농어촌전형을 수시 전략에 반영하는 상담도 함께 해드립니다. 나주 과외비용은 학년·과목에 따라 다르니 상담 시 안내해드립니다.</p>
-    </div>
-    <div class="region-grid">
-      <a href="#apply">빛가람동</a>
-      <a href="#apply">금남동</a>
-      <a href="#apply">성북동</a>
-      <a href="#apply">송월동</a>
-      <a href="#apply">영강동</a>
-      <a href="#apply">이창동</a>
-      <a href="#apply">죽림동</a>
-      <a href="#apply">남평읍</a>
-      <a href="#apply">금천면</a>
-      <a href="#apply">세지면</a>
-      <a href="#apply">왕곡면</a>
-      <a href="#apply">반남면</a>
-      <a href="#apply">다시면</a>
-    </div>
-  </div>
-</section>
+
 
 <section class="section-alt" id="schools-teaser">
   <div class="wrap">
@@ -325,7 +303,27 @@
       <div class="point-card"><div class="point-icon">⌨</div><h3>코딩</h3><p>블록코딩부터 파이썬까지, 학교 정보 교과와 연계해 기초부터 차근차근 지도합니다.</p></div>
     </div>
   </div>
+</section><!--홈선생님-->
+<section id="teachers-home">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">TEACHERS</div>
+      <h2>나주과외 선생님</h2>
+      <p>과목과 학년에 맞춰 1:1 화상으로 수업하는 선생님들입니다. 카드를 누르면 바로 상담으로 이어집니다.</p>
+    </div>
+    <div class="review-grid">
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어 기초부터 내신까지</div><h3>한O인 선생님</h3></div></div><p>나주과외에서 초·중·고 학생의 영어 공부를 맡습니다. 영어영문학을 전공하고 강사 2년, 영어 도서 관리·교육 콘텐츠 기획 3년의 경험을 갖춘 초·중·고 영어 코치입니다. 나선형 반복학습으로 구조적인 영어 실력을 쌓아주며, 파닉스의 소리 원리와 문장 구조를 단계별로 익히는 탄탄한 읽기 훈련을 화상수업으로 진행합니다. 매 수업 퀴즈 테스트와 교과서 본문 마스터로 중학교 내신과 서술형 평가를 대비합니다.</p><ul class="tc-tags"><li>초·중·고</li><li>영어</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어 · 초·중·고 1:1</div><h3>손O선 선생님</h3></div></div><p>나주과외 소속으로 초·중·고 영어를 지도합니다. 초·중등 영어를 지도하는 화상수업 여자 코치입니다. 영어를 전공하고 사회복지학 학사를 취득했으며, 종로 어학원 강사와 필리핀·뉴질랜드 어학연수 경험, 6년 이상의 영어 교육 봉사 경력을 갖추었습니다. 파닉스부터 중등 내신까지 체계적으로 지도하며, 칭찬과 격려로 자신감을 키워 영어를 좋아하게 만드는 따뜻한 학습 멘토입니다.</p><ul class="tc-tags"><li>초·중·고</li><li>영어</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">초·중·고·검정고시 영어 맞춤 지도</div><h3>이O연 선생님</h3></div></div><p>초·중·고·검정고시 영어 내신을 함께 준비하는 선생님입니다. 에듀코 1급의 장기근속 화상 영어 과외 코치입니다. 체계적인 커리큘럼으로 단어·독해·문법·라이팅을 지도하고 트렌디한 영어 영상으로 학생의 흥미를 이끕니다. 모의고사 유형별 풀이 요령 수업으로 등급 향상을 돕고, 호주 유학 2년 경험을 살려 고3·재수생·검정고시 수업까지 폭넓게 진행합니다.</p><ul class="tc-tags"><li>초·중·고</li><li>영어</li><li>검정고시</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">초·중·고 수학 맞춤 지도</div><h3>문O연 선생님</h3></div></div><p>초·중·고 수학 내신을 함께 준비하는 선생님입니다. 초등학교·고등학교 수업 보조교사로 활동한 초등수학 전문 방문·화상 수업 코치입니다. 서울 서대문구 북가좌동·남가좌동·연희동과 마포구 합정동, 은평구 응암동에서 초·중등 수학 과외를 진행하며, 일본어 회화와 기본 문법 수업도 가능합니다. 친근한 분위기 속에서 어려운 서술형 문제도 차근차근 풀어내며 공부의 재미를 알려 줍니다.</p><ul class="tc-tags"><li>초·중·고</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 기초부터 내신까지</div><h3>이O주 선생님</h3></div></div><p>나주과외에서 초·중·고 학생의 수학 공부를 맡습니다. 수학과를 우수한 성적으로 졸업한 30대 여성 코치로, 화상수업으로 중·고등 수학 과외를 진행합니다. 5년간 수학학원 전임강사로 활동한 탄탄한 교수법을 바탕으로, 하위권 학생은 기초부터 다지고 중위권 학생은 반복 학습으로 상위권을 목표로 지도합니다. 책임감 있는 내신 관리와 친근한 분위기로 학생들이 편안하게 수업에 임하도록 돕습니다.</p><ul class="tc-tags"><li>초·중·고</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">초·중·고 영어 맞춤 지도</div><h3>이O연 선생님</h3></div></div><p>초·중·고 영어 내신을 함께 준비하는 선생님입니다. 초등부터 고3까지 학생의 수준과 목표에 맞춘 영어 화상수업 전문 코치입니다. 국내외 대학을 졸업하고 해외 호텔 근무 경력을 갖추었으며, 강남과 목동 지역에서 학원과 과외로 다수의 지도 경험을 쌓았습니다. 초등에서는 기초와 습관을, 중등에서는 정확한 개념을, 고등에서는 실전 문제 해결력을 완성하는 단계별 맞춤 코칭을 제공합니다.</p><ul class="tc-tags"><li>초·중·고</li><li>영어</li></ul></a>
+    </div>
+    <p style="text-align:center;margin-top:28px;"><a href="/about.html#teacher-list" style="display:inline-block;padding:13px 26px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;">선생님 672명 전체 보기 →</a></p>
+  </div>
 </section>
+<!--/홈선생님-->
+
 
 <section id="why">
   <div class="wrap">
@@ -342,6 +340,60 @@
   </div>
 </section>
 
+<section id="areas" class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">NAJU</div>
+      <h2>나주시<br>어디서나 동일한 커리큘럼</h2>
+      <p>빛가람동(혁신도시)·시내권은 물론 성북동·영강동, 남평읍과 금천면·세지면·왕곡면·반남면·다시면 읍면 지역까지, 화상으로 동일한 커리큘럼을 받을 수 있습니다. 학원이 밀집한 혁신도시든, 읍면지역 학원 부족 고민이 있는 지역이든 서울과 동일한 선생님, 동일한 커리큘럼으로 초등 기초부터 중고등 내신까지 준비할 수 있습니다. 나주시는 대부분 농어촌전형 대상 지역이라, 나주 농어촌전형을 수시 전략에 반영하는 상담도 함께 해드립니다. 나주 과외비용은 학년·과목에 따라 다르니 상담 시 안내해드립니다.</p>
+    </div>
+    <div class="region-grid">
+      <a href="#apply">빛가람동</a>
+      <a href="#apply">금남동</a>
+      <a href="#apply">성북동</a>
+      <a href="#apply">송월동</a>
+      <a href="#apply">영강동</a>
+      <a href="#apply">이창동</a>
+      <a href="#apply">죽림동</a>
+      <a href="#apply">남평읍</a>
+      <a href="#apply">금천면</a>
+      <a href="#apply">세지면</a>
+      <a href="#apply">왕곡면</a>
+      <a href="#apply">반남면</a>
+      <a href="#apply">다시면</a>
+    </div>
+  </div>
+</section>
+
+<!--홈FAQ-->
+<section id="faq-home" class="section-alt">
+  <div class="wrap" style="max-width:760px;">
+    <div class="section-head">
+      <div class="eyebrow-line">FAQ</div>
+      <h2>자주 묻는 질문</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">예비 중1·예비 고1인데 지금부터 준비해도 될까요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>네, 겨울방학은 학년이 바뀌기 전 가장 여유 있게 준비할 수 있는 시기입니다. 예비 중1은 초등 과정에서 놓친 부분을 점검하고 중등 학습 습관을 미리 잡아두면 좋고, 예비 고1은 중학교 내신과는 다른 고등 내신·수능 체제에 맞춰 학습 방향을 미리 설정해두는 것이 중요합니다. 나주 학생들도 화상 수업으로 겨울방학 선행학습을 시작하실 수 있습니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">나주과외는 어느 학년까지 지도하나요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>초1부터 고3까지 지도합니다. 초등 시기에는 국어·수학·영어 기초와 학습 습관을, 중고등 시기에는 자유학기제 활용부터 고교학점제 과목 선택·내신 관리까지 이어서 봐드립니다. 고교학점제에서는 내신이 9등급에서 5등급 상대평가로 바뀌는 만큼, 학년이 올라가기 전에 미리 대비합니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">초등 때부터 봐주신 선생님이 중고등학교 가서도 계속 봐주시나요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>선생님과 학생의 호흡, 학교 일정 등을 고려해 가능한 경우 이어서 배정해드리며, 학년이 바뀌어 과목 전문성이 더 맞는 선생님이 있다면 상담을 통해 조정해드립니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">학습 진단은 어떻게 진행되나요? 비용이 드나요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>학습 진단은 무료이며, 신청 후 1:1로 현재 학년 수준과 놓친 부분을 진단해드립니다. 결과를 바탕으로 학생에게 맞는 선생님과 커리큘럼을 상담 후 안내해드립니다.</p></div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:26px;"><a href="/faq.html" style="font-weight:700;color:var(--coral-dark);">자주 묻는 질문 26개 전체 보기 →</a></p>
+  </div>
+</section>
+<!--/홈FAQ-->
 <section id="apply" class="cta-section">
   <div class="wrap" style="max-width:640px;">
     <h2>우리 아이 학습 진단,<br>무료로 받아보세요</h2>
